@@ -110,16 +110,7 @@
 - 🏅 **Linear Regression & Modeling** — Duke University *(Coursera)*
 - 🏅 **AI for Beginners Workshop** — Skill India Initiative
 - 🏅 **AI Tools & Claude Workshop** — be10x *(Oct 2026)*
-
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sadbuddhib-netizen&show_icons=true&theme=radical&hide_border=true&title_color=0077B5&icon_color=0077B5" alt="Sadbuddhi's GitHub Stats" height="150" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sadbuddhib-netizen&theme=radical&hide_border=true&stroke=0077B5&ring=0077B5&fire=0077B5" alt="Streak Stats" height="150" />
-</div>
-
+  
 ---
 
 ### 📫 Connect With Me

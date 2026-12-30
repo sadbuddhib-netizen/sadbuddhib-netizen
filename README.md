@@ -1,13 +1,13 @@
 <div align="center">
 
   # Hi, I'm Sadbuddhi Bhaigade 👋
-  ### 📊 Aspiring Data Analyst | Turning Raw Data into Business Insights
+
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sadbuddhibhaigade)
   [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sadbuddhib-netizen)
   [![Status](https://img.shields.io/badge/Status-Open_to_Roles-28a745?style=for-the-badge&logo=checkmarx&logoColor=white)](#)
 
-  📍 **Mumbai, India** &nbsp;|&nbsp; 🎓 **B.Sc. IT (Graduating 2026)** &nbsp;|&nbsp; 💼 **Seeking Entry-Level Data Analyst Roles**
+  📍 **Mumbai, India** &nbsp;|&nbsp; 🎓 **B.Sc. IT (Graduating 2026)** &nbsp;|&nbsp; 💼 
 
 </div>
 
